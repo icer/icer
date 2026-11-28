@@ -59,19 +59,6 @@ Vengo del diseño, así que lo que entrego se ve bien. Vengo de 13 años en prod
 
 ---
 
-<h3 align="center">📊 GitHub</h3>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=icer&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=icer&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=8" alt="Lenguajes más usados" height="165">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=icer&theme=tokyonight&hide_border=true&border_radius=10&locale=es&date_format=j%20M%5B%20Y%5D" alt="Racha de contribuciones">
-</p>
-
----
-
 ### 💬 Conversemos
 
 ¿Tu empresa tiene un sitio que no vende o un proceso que se hace a mano cada semana?
