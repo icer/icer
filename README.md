@@ -67,7 +67,7 @@ Vengo del diseño, así que lo que entrego se ve bien. Vengo de 13 años en prod
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=icer&theme=tokyo-night&hide_border=true&radius=10&area=true" alt="Actividad" width="98%">
+  <img src="https://streak-stats.demolab.com?user=icer&theme=tokyonight&hide_border=true&border_radius=10&locale=es&date_format=j%20M%5B%20Y%5D" alt="Racha de contribuciones">
 </p>
 
 ---
