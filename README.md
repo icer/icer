@@ -1,21 +1,19 @@
-<a href="https://icer.github.io"><img src="assets/banner-ia.svg" alt="La IA trabaja. Tú mandas. Iván Cervantes, asesoría en IA para tu negocio" width="100%"></a>
+<a href="https://icer.github.io"><img src="assets/banner.jpg" alt="La IA prepara el trabajo. Tú lo apruebas. Iván Cervantes, asesoría en IA para negocios" width="100%"></a>
 
-Asesoro uno a uno a dueños de negocios para usar la inteligencia artificial como herramienta: **conecta** lo que ya tienes, **crea** lo que falta y te deja el **control**. Soy diseñador gráfico y desarrollador, con trece años en los sitios de las marcas de Stellantis en Chile.
+Asesoro a negocios que venden por WhatsApp. Tomo los mensajes, precios y pagos que tienen sueltos y los convierto en trabajo listo para aprobar. La IA conecta y crea; el dueño decide qué sale.
 
-**[Haz el recorrido con voz](https://icer.github.io)** o **[agenda 30 minutos](https://calendly.com/ivanignacioc/30min)**
+**[Mira un ejemplo](https://icer.github.io/#ejemplo)** o **[agenda 30 minutos](https://calendly.com/ivanignacioc/30min)**
 
-## Qué hace la IA y qué decides tú
+## Qué resuelve
 
-| Pieza | La IA conecta y crea | Tú decides |
+| | Lo que hace la IA | Lo que decides tú |
 |---|---|---|
-| **Atraer** | Anuncios y contenido para gente que ya quiere comprar | Cuánto gastar y qué publicar |
-| **Responder** | Respuestas con tu precio, tu stock y tu despacho reales | Los descuentos y las excepciones |
-| **Cotizar** | La cotización con tu formato y su seguimiento | Si se envía |
-| **Cobrar** | El link de pago, el aviso y la boleta | Qué se marca como pagado |
-| **Cuidar** | El historial de cada cliente y el mensaje para volver a venderle | A quién escribirle |
-| **Medir** | Un reporte semanal que llega solo | Qué se pausa y qué sigue |
+| **Atiende** | Contesta precio, stock y despacho con tus datos reales, a cualquier hora | Los descuentos y las conversaciones que piden una persona |
+| **Cotiza** | Arma la cotización con tu formato y recuerda a los dos días | Si se envía |
+| **Cobra** | Confirma el pago, emite la boleta y te avisa para despachar | Cuándo despachar |
+| **Ordena** | Junta en una página qué entró, qué falta cobrar y qué anuncio vendió | Qué precio cambia, con tu código |
 
-Las claves las escribes tú, las cuentas quedan a tu nombre y me quitas el acceso cuando quieras.
+Las cuentas quedan a tu nombre, las claves las escribes tú y me quitas el acceso cuando quieras.
 
 ## Lo que sé hacer y dónde se comprueba
 
