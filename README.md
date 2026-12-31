@@ -1,31 +1,41 @@
-<a href="https://icer.github.io"><img src="assets/banner-360.svg" alt="Tu negocio debería girar sin ti. Iván Cervantes: ordeno, conecto y automatizo" width="100%"></a>
+<a href="https://icer.github.io"><img src="assets/banner-ia.svg" alt="La IA trabaja. Tú mandas. Iván Cervantes, asesoría en IA para tu negocio" width="100%"></a>
 
-Ayudo a empresas a **ordenar, conectar y automatizar su gestión**, para que el negocio no dependa de que el dueño esté en todo. Soy diseñador gráfico y desarrollador: trece años en los sitios de las marcas de Stellantis en Chile, y tiendas online armadas desde cero.
+Asesoro uno a uno a dueños de negocios para usar la inteligencia artificial como herramienta: **conecta** lo que ya tienes, **crea** lo que falta y te deja el **control**. Soy diseñador gráfico y desarrollador, con trece años en los sitios de las marcas de Stellantis en Chile.
 
 **[Haz el recorrido con voz](https://icer.github.io)** o **[agenda 30 minutos](https://calendly.com/ivanignacioc/30min)**
 
-## La vuelta completa
+## Qué hace la IA y qué decides tú
 
-| Área | Hoy, a mano | Andando solo |
+| Pieza | La IA conecta y crea | Tú decides |
 |---|---|---|
-| **Marketing** | Publicas cuando queda tiempo | Campañas y correos conectados a la tienda |
-| **Ventas** | Pedidos por cinco lados | Tienda que muestra stock, cobra y confirma |
-| **Cotizaciones** | Copiar la anterior y corregir | Cálculo con tus reglas, documento listo |
-| **Cobros** | Revisar la cuenta y perseguir | Links de pago y avisos antes del vencimiento |
-| **Clientes** | Responder lo mismo todo el día | Agente de IA con la información real del negocio |
-| **Reportes** | Una tarde de planillas | Resumen que llega solo |
+| **Atraer** | Anuncios y contenido para gente que ya quiere comprar | Cuánto gastar y qué publicar |
+| **Responder** | Respuestas con tu precio, tu stock y tu despacho reales | Los descuentos y las excepciones |
+| **Cotizar** | La cotización con tu formato y su seguimiento | Si se envía |
+| **Cobrar** | El link de pago, el aviso y la boleta | Qué se marca como pagado |
+| **Cuidar** | El historial de cada cliente y el mensaje para volver a venderle | A quién escribirle |
+| **Medir** | Un reporte semanal que llega solo | Qué se pausa y qué sigue |
 
-Primero se ordena, después se conecta y al final se automatiza. Tú sigues decidiendo.
+Las claves las escribes tú, las cuentas quedan a tu nombre y me quitas el acceso cuando quieras.
 
-## Trabajo que puedes abrir
+## Lo que sé hacer y dónde se comprueba
 
-- **[Shilefy](https://shilefy.cl)**: mi negocio de tiendas Shopify con un agente de IA que responde por precios, stock y despacho.
-- **[Pitbikes](https://pitbikes.cl)**: tienda completa, de la ficha de producto a la campaña en Meta.
-- **[Peugeot Chile](https://www.peugeot.cl)** y **[Opel Chile](https://www.opel.cl)**: páginas de modelo, formularios y cotizadores sobre Adobe Experience Manager.
-- **[fondos-concursables](https://github.com/icer/fondos-concursables)**: herramienta abierta para Claude que revisa una postulación contra las bases antes de enviarla.
+**Conectar**
+- Agentes de IA que atienden clientes: habla con Shile-hi en [shilefy.cl](https://shilefy.cl)
+- Servidores MCP para administrar una tienda desde Claude o Gemini: [Shilefy Tienda IA](https://shilefy.cl/products/administra-tu-tienda-desde-cualquier-ia), en grupo piloto
+- Automatización con n8n y Cloudflare Workers
+- Pagos, envíos y boletas de Chile: Webpay, Mercado Pago, Flow y Bsale
 
-## Con qué lo hago
+**Crear**
+- Desarrollo con Claude Code: [el código de mi sitio](https://github.com/icer/icer.github.io)
+- Tiendas Shopify, WooCommerce y Jumpseller: [pitbikes.cl](https://pitbikes.cl)
+- Sitios corporativos en Adobe Experience Manager: [peugeot.cl](https://www.peugeot.cl) y [opel.cl](https://www.opel.cl)
+- JavaScript, TypeScript, PHP y WordPress
 
-Shopify, WooCommerce, Jumpseller, WordPress, Adobe Experience Manager, n8n, Claude, PHP, JavaScript, HTML y CSS.
+**Controlar**
+- Permisos y aprobación por cada cambio: solo lectura por defecto
+- Instrucciones a medida (skills) para Claude: [fondos-concursables](https://github.com/icer/fondos-concursables), código abierto
+- Campañas en Meta medidas anuncio por anuncio
+
+Cuando hay que instalar el sistema completo y mantenerlo mes a mes, lo hago con [Shilefy](https://shilefy.cl), mi empresa.
 
 Santiago de Chile. [LinkedIn](https://www.linkedin.com/in/icervantescerda)
